@@ -1,3 +1,5 @@
+import TrafficSignal from "./trafic";
+
 import CompStatefull from "./components/statefull";
 import CompStateless from "./components/stateless";
 
@@ -5,10 +7,12 @@ import ParentProp from "./props/parent";
 
 import CountController from "./hooks/counting";
 
+import ControledForms from "./forms/controlled"
+
 const App= ()=> <>
   <a href="https://github.com/ojhaanmol/anmol-demoing-react">code</a>
 
-  <CompStatefull/>
+  {/* <CompStatefull/>
   { new CompStatefull().render() }
 
   <CompStateless/>
@@ -18,6 +22,10 @@ const App= ()=> <>
   <ParentProp />
 
   <CountController />
+
+  <TrafficSignal /> */}
+
+  <ControledForms />
 
 </>
 
